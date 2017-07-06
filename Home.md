@@ -15,7 +15,7 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # WEEK 1 HOMEWORK, due July 11
-### complete Intro to Code handouts 2, 3, 4, 5
+### complete Intro to Code handouts 2, 3, 4, 5 ... we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability
 ### devlog 01: "the door problem", read and write a short response https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-01:-The-Door-Problem
 ### re-create an NYC landmark OR your favorite place in the city
 - place at least ~150 objects (cubes, cylinders, spheres, etc.) OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
