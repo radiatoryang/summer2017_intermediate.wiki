@@ -6,7 +6,7 @@
 2. in Windows Explorer or OSX Finder, ZIP the entire folder that Unity produces..... on Windows, right-click on folder and select "Send To >> Compressed Folder"... on Mac OSX, right-click on folder and select "Compress Items"
 3. on itch.io, create a new game; select "HTML" format; upload the ZIP file; change dimensions to 1000 x 800; click "Save" at bottom;
 4. on itch.io, click "view page" or browse to your game's actual page; verify it works
-5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public")
+5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 
 ***
 HOMEWORK GOES BELOW HERE
