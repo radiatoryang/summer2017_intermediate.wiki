@@ -25,7 +25,7 @@ HOMEWORK GOES BELOW HERE
 - import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
 - add a text label (what is this place?) using 3D Text / "Text Mesh"
 - static camera ONLY! no player controllers or input allowed!
-- build out to WebGL and link to the webpage below
+- build out to WebGL
 
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
