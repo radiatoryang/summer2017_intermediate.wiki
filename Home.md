@@ -37,3 +37,5 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 example of posting a link: write your name, then paste an itch.io URL: 
 
 - (EXAMPLE) Robert: https://radiatoryang.itch.io/apollo2
+
+- Jeremy: https://je1067.itch.io/apartment-exercise
