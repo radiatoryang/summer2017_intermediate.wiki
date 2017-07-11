@@ -17,8 +17,8 @@ _first, we must tell git to turn your project folder into a repository_
 1. in GitKraken's menubar at the top, select File > Init Repo
 2. in sidebar, select Init > Local Only (DO NOT select "GitHub", we have to do it manually)
 3. set "New repository path" to your Unity project folder (the folder containing Assets, ProjectSettings, etc.)
-4. set ".gitignore Template" to "Unity"
-	(Why? "gitignore" tells Git to ignore certain files and folders, like Library and Temp, which are unnecessary to keep in source control.)
+4. set ".gitignore Template" to "Unity" 
+> (Why? "gitignore" tells Git to ignore certain files and folders, like Library and Temp, which are unnecessary to keep in source control.)
 5. click "Create Repository"
 
 
