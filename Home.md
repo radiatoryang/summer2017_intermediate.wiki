@@ -57,3 +57,5 @@ example of posting a link: write your name, then paste an itch.io URL:
 - Detmarson: https://detmarsontsao.itch.io/hw1?secret=CfVlvXQBSuWdNkFaYSJxt4wpw
 
 - Raj: https://rajbasu.itch.io/igdhw1rb
+
+- Sarah: https://tromlui.itch.io/nyu-homework-1-primitives-location
