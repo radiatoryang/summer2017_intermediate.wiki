@@ -20,6 +20,8 @@ HOMEWORK GOES BELOW HERE
 
 ## complete the vector math handout (it doesn't count for a grade) but we'll go over it on thursday
 
+## follow the GitKraken GitHub handout you got in class, and follow instructions for uploading your project folder to GitHub
+
 ## develop: a 2-3 minute "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure"
 - camera perspective can be 2.5D "top down" / or a "third person" mode, up to you? also, you can write camera code, OR you can just parent the camera to your player object, it's up to you
