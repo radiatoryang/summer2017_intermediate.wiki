@@ -46,7 +46,7 @@ example of posting a link: write your name, then paste an itch.io URL:
 
 - Beckett: https://beckett-m.itch.io/nyc-location
 
-- David: https://rat-haus.itch.io/homework-711
+- David: https://rat-haus.itch.io/homework-711?secret=QI16rCNDIHfDi1MK3AzphsbWP6A
 
 - Anthony: https://ak6894.itch.io/shake-shack
 
