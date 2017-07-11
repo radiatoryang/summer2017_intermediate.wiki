@@ -14,6 +14,7 @@ ADD YOUR RESPONSES BELOW HERE
 (example) Robert: this is a great response blah blah blah blah blah blah blah I think this reading was great blah blah
 
 ***
+Jack: The best job to me would be in the realms of gameplay programming, writing, and/or designer. My desire in creating games is to create true immersion. My idea of immersion is the state in which the player feels truly existing within the game world, making meaningful decisions that highlight who they are as a person. They feel emotions from the game as action directly happens to them, the player. These are the moments I want to capture. Conversely, my least favorite would be PR. I spent a summer as a social media intern and it was one of the most bleak experiences of my life.
 
 Liam: FX Artist sounds the best to me because you can make stuff look really cool, such as adding explosions or other effects to make the game pop. Legal sounds like the worst job to me because you only get to focus on what could go wrong, which doesn’t appeal to me. Lighter sounds like a weird job to me because it’s interesting how much though goes into each shadow. Game developers are focused on making a designer’s vision for a game a reality, implementing all parts of the design, whereas the designers decide the purpose and vision of the game.
 
