@@ -20,7 +20,7 @@ HOMEWORK GOES BELOW HERE
 
 ## complete the vector math handout (it doesn't count for a grade) but we'll go over it on thursday
 
-## follow the GitKraken GitHub handout you got in class, and follow instructions for uploading your project folder to GitHub
+## follow the GitKraken GitHub guide to upload your project to GitHub https://github.com/radiatoryang/summer2017_intermediate/wiki/GUIDE:-intro-to-GitKraken-&-GitHub-&-Unity
 
 ## develop: a 2-3 minute "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure"
