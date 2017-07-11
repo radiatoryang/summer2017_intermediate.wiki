@@ -16,7 +16,7 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 2A HOMEWORK, due July 13
 
-## devlog 02A: read 10PRINT ch. 10 "Introduction"
+## devlog 02A: read 10PRINT ch. 10 "Introduction" https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-02A:-10PRINT-ch.-10
 
 ## complete the vector math handout (it doesn't count for a grade) but we'll go over it on thursday
 
