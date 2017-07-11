@@ -43,3 +43,5 @@ example of posting a link: write your name, then paste an itch.io URL:
 - Liam: https://spltsecnd.itch.io/times-square
 
 - Audie: https://chortletortle.itch.io/washington-mews
+
+- Beckett: https://beckett-m.itch.io/nyc-location
