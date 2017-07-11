@@ -53,3 +53,5 @@ example of posting a link: write your name, then paste an itch.io URL:
 - Omar: https://omardir.itch.io/nyc-landmark
 
 - Akash: https://ar3451.itch.io/empirestate
+
+- Detmarson: https://detmarsontsao.itch.io/hw1?secret=CfVlvXQBSuWdNkFaYSJxt4wpw
