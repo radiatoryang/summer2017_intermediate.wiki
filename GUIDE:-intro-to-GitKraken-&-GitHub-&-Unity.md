@@ -38,7 +38,8 @@ _now that we have a commit, we can upload our commits to GitHub's copy of our re
 1. go to GitHub.com, click the "+" button in the upper right, select "New repository"
 2. type in a good descriptive repo name, click "Create repository" button at bottom
 > (WARNING: DO NOT ENABLE "Initialize this repository with a readme" OR IT WILL BREAK EVERYTHING (we already initialized it locally on your computer, so we don't want to initialize again on github)
-3. copy the Clone URL (it should start with "https://" and end with ".git")
+3. you now have a brand new, totally empty Git repo on GitHub
+4. select and copy the Clone URL on the webpage (it should start with "https://" and end with ".git")
 
 
 ## PART 5: CONNECT YOUR REMOTE REPO TO YOUR LOCAL REPO
