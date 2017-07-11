@@ -1,7 +1,11 @@
 This is a guide to help you put your Unity project folder on GitHub
 
+"source control" = fancy internet way of backing up files / sharing files / collaborating with others
+"Git" = one of many different source control methods
+"GitHub" = the most popular Git service in the world, it's free too
+
 ## PART 1: GET EVERYTHING READY
-1. IMPORTANT: first, make a Unity project folder; save at least one file in it
+1. IMPORTANT: if you don't already have a Unity project folder ready to backup, then make a new Unity project folder now; make sure to save at least one file in it (an empty scene file, etc.)
 2. if you don't already, go to GitHub.com and make a free account
 3. download and install Gitkraken; if prompted, give it your GitHub login
 4. open Gitkraken
@@ -10,7 +14,7 @@ This is a guide to help you put your Unity project folder on GitHub
 ## PART 2: INITIALIZE YOUR LOCAL REPO ("local" = on your laptop)
 _first, we must tell git to turn your project folder into a repository_
 
-1. in menubar, select File > Init Repo
+1. in GitKraken's menubar at the top, select File > Init Repo
 2. in sidebar, select Init > Local Only (DO NOT select "GitHub", we have to do it manually)
 3. set "New repository path" to your Unity project folder (the folder containing Assets, ProjectSettings, etc.)
 4. set ".gitignore Template" to "Unity"
