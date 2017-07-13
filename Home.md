@@ -48,6 +48,8 @@ Jeremy: https://je1067.itch.io/treasure-exercise / https://github.com/je1067/Int
 
 Liam: https://spltsecnd.itch.io/treasure-hunt-lost-penguin / https://github.com/liamjkelly/Treasure-Hunt-Game
 
+Omar: https://omardir.itch.io/snowman-treasure-hunt?secret=Nxm7bSjxmgrOrQsjPgbQqN8 https://github.com/Tonic720/Treasure_Hunt_Demo
+  
 
 
 
