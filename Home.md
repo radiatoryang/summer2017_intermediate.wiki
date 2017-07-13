@@ -55,7 +55,7 @@ https://github.com/Reapeth/InterGameDev
 
 Audie: https://chortletortle.itch.io/cat-nap x https://github.com/chortletortle/interdevassignment2
 
-Sarah: https://tromlui.itch.io/nyu-homework-2-fumblebee
+Sarah: https://tromlui.itch.io/nyu-homework-2-fumblebee x 
 https://github.com/tromlui/FumbleBee
 
 
