@@ -53,7 +53,7 @@ Omar: https://omardir.itch.io/snowman-treasure-hunt?secret=Nxm7bSjxmgrOrQsjPgbQq
 Detmarson: https://detmarsontsao.itch.io/hw2?secret=yR0XKJCEWjOlqbOuLJ2aeuKZeg
 https://github.com/Reapeth/InterGameDev
 
-
+Audie: https://chortletortle.itch.io/cat-nap x https://github.com/chortletortle/interdevassignment2
 
 
 
