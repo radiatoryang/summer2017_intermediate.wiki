@@ -44,6 +44,8 @@ HOMEWORK GOES BELOW HERE
 ***
 UPLOAD A WEBGL PLAYER ONTO ITCH.IO *AND* LINK TO YOUR PROJECT'S GITHUB REPO
 ***
+Jeremy: https://je1067.itch.io/treasure-exercise / https://github.com/je1067/IntDev_Summer17_Treasure
+
 
 
 
