@@ -16,7 +16,7 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 2B HOMEWORK, due July 18
 
-## DEVLOG 02B: read 10PRINT ch. 25 "Ports" and respond
+## DEVLOG 02B: read 10PRINT ch. 25 "Ports" and respond https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-02B:-10PRINT-ch.-25
 
 ## develop: a Rube Goldberg machine
 - 7+ phases (i.e. 7 dominos = 1 phase)
