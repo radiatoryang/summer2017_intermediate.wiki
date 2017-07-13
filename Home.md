@@ -50,7 +50,8 @@ Liam: https://spltsecnd.itch.io/treasure-hunt-lost-penguin / https://github.com/
 
 Omar: https://omardir.itch.io/snowman-treasure-hunt?secret=Nxm7bSjxmgrOrQsjPgbQqN8 https://github.com/Tonic720/Treasure_Hunt_Demo
   
-
+Detmarson: https://detmarsontsao.itch.io/hw2?secret=yR0XKJCEWjOlqbOuLJ2aeuKZeg
+https://github.com/Reapeth/InterGameDev
 
 
 
