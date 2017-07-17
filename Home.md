@@ -92,7 +92,7 @@ https://github.com/tromlui/FumbleBee
 
 David: https://rat-haus.itch.io/homework2?secret=Th8jjewX9AFEeZ5O422WjPJt5U
 
-Beckett: beckett-m.itch.io/birthday-surprise | github.com/beckettm/birthday-surprise
+Beckett: https://beckett-m.itch.io/birthday-surprise | https://github.com/beckettm/birthday-surprise
 
 
 ***
