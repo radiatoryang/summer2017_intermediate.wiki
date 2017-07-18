@@ -39,7 +39,7 @@ Sarah: https://tromlui.itch.io/nyu3-rube-goldberg-roller-coaster x https://githu
 
 Liam: https://spltsecnd.itch.io/rude-goldberg-machine / https://github.com/liamjkelly/Rude-Goldberg-Machine
 
-Beckett: https://beckett-m.itch.io/wake-him-up
+Beckett: https://beckett-m.itch.io/wake-him-up / https://github.com/beckettm/wake-him-up
 
 Jeremy: https://je1067.itch.io/physics-based-rube-goldberg-machine 
 https://github.com/je1067/Rube_Goldberg_Machine_2017
