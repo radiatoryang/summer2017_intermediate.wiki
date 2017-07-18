@@ -19,11 +19,8 @@ HOMEWORK GOES BELOW HERE
 - it's pretty intensive for most laptops, don't get your hopes TOO high
 
 ## DEVLOG 3A: prototyping your midterm project
-- in 1-2 sentences, what is your game concept?
-- what are the controls, and what is your camera perspective? why?
-- what is the core interaction / systems? (you only have time for 1)
-- write a rough "asset list" for what you think you'll need (3D models? sounds? textures? etc)
-- write a "todo list" for the next 2 days, what do you need to do to make a simple "toy" prototype?
+- https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-03A:-plan-your-midterm-project
+- do this BEFORE starting work in Unity
 
 ## DEVELOP: a simple "toy" prototype for your midterm
 - make a simple test level that shows all the main systems of your game
