@@ -32,7 +32,8 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to your WebGL player + GitHub repo below!
 ***
-
+Detmarson: https://detmarsontsao.itch.io/hw3?secret=buXKiVH2MPuS2ORxHF4sc954h1w
+https://github.com/Reapeth/HW3
             
 
           
