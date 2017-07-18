@@ -47,7 +47,8 @@ https://github.com/je1067/Rube_Goldberg_Machine_2017
 Omar: https://omardir.itch.io/rube-goldberg?secret=4oYBfPjypmRASw4aubAC3MSMk
 https://github.com/Tonic720/Rube_Goldberg
 
-Audie: goes here!
+Audie: https://chortletortle.itch.io/a-rube-goldberg-machine
+https://github.com/chortletortle/student-debt-rube-goldberg
 
           
 
