@@ -12,6 +12,42 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 3A HOMEWORK, due July 20
+
+## INSTALL: Substance Painter
+- free version for students... it may take a day for them to validate your status? do this ASAP https://www.allegorithmic.com/buy/education
+- it's pretty intensive for most laptops, don't get your hopes TOO high
+
+## DEVLOG 3A: prototyping your midterm project
+- in 1-2 sentences, what is your game concept?
+- what are the controls, and what is your camera perspective? why?
+- what is the core interaction / systems? (you only have time for 1)
+- write a rough "asset list" for what you think you'll need (3D models? sounds? textures? etc)
+- write a "todo list" for the next 2 days, what do you need to do to make a simple "toy" prototype?
+
+## DEVELOP: a simple "toy" prototype for your midterm
+- make a simple test level that shows all the main systems of your game
+- player movement should be done
+- core mechanic should be functional
+- gameplay object should be functional (enemy? powerup? collectible?)
+- build out to webGL, link to your GitHub repo too
+
+# MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
+- individually, make a short small AUTOBIOGRAPHICAL game inspired by some memory / moment of your life
+- character-based game (move a character around in a world) with 1 core mechanic (you decide)
+- in Maya: 
+    - make 1+ "character assets" (a person? a dog?)
+	- make 1+ "environment assets" (a house? a tree?)
+	- make 1+ "gameplay objects" (a car? a collectible? a powerup?)
+- no terrain tool please + code most of it yourself, don't use Unity Standard Assets
+- regularly update your GitHub repo throughout development
+- export out to WebGL
+- past examples: https://technical.ly/brooklyn/2017/03/16/play-17-student-games-robert-yang-nyu-game-center/
+
+
+
+***
+
 # WEEK 2B HOMEWORK, due July 18
 
 ## DEVLOG 02B: read 10PRINT ch. 25 "Ports" and respond https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-02B:-10PRINT-ch.-25
