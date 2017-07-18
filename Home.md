@@ -29,6 +29,17 @@ HOMEWORK GOES BELOW HERE
 - gameplay object should be functional (enemy? powerup? collectible?)
 - build out to webGL, link to your GitHub repo too
 
+***
+add links to your early WebGL prototype + your github repo
+***
+
+
+
+
+
+
+         
+
 # MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
 - individually, make a short small AUTOBIOGRAPHICAL game inspired by some memory / moment of your life
 - character-based game (move a character around in a world) with 1 core mechanic (you decide)
