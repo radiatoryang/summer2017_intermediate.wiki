@@ -43,6 +43,9 @@ Beckett: https://beckett-m.itch.io/wake-him-up
 
 Jeremy: https://je1067.itch.io/physics-based-rube-goldberg-machine 
 https://github.com/je1067/Rube_Goldberg_Machine_2017
+
+Omar: https://omardir.itch.io/rube-goldberg?secret=4oYBfPjypmRASw4aubAC3MSMk
+https://github.com/Tonic720/Rube_Goldberg
           
 
           
