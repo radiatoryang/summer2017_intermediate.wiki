@@ -79,3 +79,9 @@ Models
 Todo:
 - Script dialogue for the NPCs
 - Code the controllers for the player, npc, and sister objects.
+Omar: The idea of my game is my experience of my first job which was kind of a stock boy of a gourmet cheese shop which was is an odd job I know. The gameplay will consist of customers walking into the shop and giving their orders at that counter the players must go to the back of the store and collect each piece of the order one at a time and be careful not to drop the order and must be completed in a time limit. After each task is completed a new customer will walk in and this will be repeated until your shift is over. 
+The game will be first person mainly because it gives you a good consider the worker's eyes and feel the stress of them.
+The core action of the game will be grabbing the required item without dropping them in a time limit. If you bump into a wall wrong or move to fast you may drop the item.
+For assets, I will need to create the different types of cheeses as well as model the store and create customers that will walk in and give their order.
+To-do list create a basic shop for simple version try to adjust first person controls we did in class. Write code to allow the player to pick up and put down objects. Create a sample store to test out controls 
+Controls for game move with WASD move camera with mouse pick up with E toss item with right click drop with left click.
