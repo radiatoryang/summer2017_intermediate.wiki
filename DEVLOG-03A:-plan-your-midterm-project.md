@@ -38,3 +38,8 @@ TODO LIST:
 
 
        
+Detmarson: My game concept is smashing bugs. Smash bad bugs for positive points and good bugs for negative points.
+The controls are the basic directional controls since the camera perspective will just be top-down.
+The core interaction is smashing bugs. Pressing [SPACE] squashes everything where your cursor is.
+Assets(bug models, fist model, arena, smashing sound, squashing sound, background music)
+Todo(fist model, player controls, placeholder arena, think of types of bugs)
