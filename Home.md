@@ -49,6 +49,8 @@ Sarah: https://tromlui.itch.io/conversations-on-the-spectrum?secret=8QUmZviNzR5P
 Akash: https://github.com/ar3451/SaveTheGameboy
 https://ar3451.itch.io/savethegameboy
 
+Omar: https://github.com/Tonic720/Midterm_2017
+https://omardir.itch.io/midterm-2017?secret=bNFgVVY3L1fbmrT46FmNapU6E2U
 
 # MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
 - individually, make a short small AUTOBIOGRAPHICAL game inspired by some memory / moment of your life
