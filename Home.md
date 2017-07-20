@@ -38,6 +38,9 @@ https://github.com/Reapeth/InterGameDev-Midterm-Prototype
 Audie: https://chortletortle.itch.io/belly-rubbing-prototype
 https://github.com/chortletortle/belly-rubbing
 
+Jeremy: https://je1067.itch.io/summer2017-midterm-demo
+https://github.com/je1067/MidtermDemo
+
 
 
          
