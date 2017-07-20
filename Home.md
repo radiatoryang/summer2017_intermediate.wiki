@@ -12,6 +12,17 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 3B HOMEWORK, due July 25
+
+## TURN IN YOUR MIDTERM PROJECT
+- I've created a "game jam" to coordinate our midterm projects, you must "join" the jam and add your project https://itch.io/jam/nyu-summer2017-midterm
+- your midterm game: must have at least 3 Maya models in it, must be playable, and must have an ending
+- your midterm game page must consist of: (a) webGL player, (b) a "cover image" screenshot, (c) 2 paragraphs of text... first paragraph is a short game description, and why you chose that game concept... second paragraph is about what was fun / not fun, or easy / hard to do in Unity, and reflecting on your work process
+
+***
+turn in your project via the Itch.io jam https://itch.io/jam/nyu-summer2017-midterm
+***
+
 # WEEK 3A HOMEWORK, due July 20
 
 ## INSTALL: Substance Painter
