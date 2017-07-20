@@ -221,3 +221,5 @@ example of posting a link: write your name, then paste an itch.io URL:
 - Raj: https://rajbasu.itch.io/igdhw1rb
 
 - Sarah: https://tromlui.itch.io/nyu-homework-1-primitives-location
+
+- Jack: https://lankleg.itch.io/tomsrestaurant-homework-week1
