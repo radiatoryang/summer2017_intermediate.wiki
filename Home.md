@@ -55,6 +55,8 @@ https://omardir.itch.io/midterm-2017?secret=bNFgVVY3L1fbmrT46FmNapU6E2U
 Anthony: https://ak6894.itch.io/midterm-work-in-progress?secret=BirXl5Bt15XYRWX9CFP5hyVgWUk
 https://github.com/ak4794/Midterm-WIP
 
+Raj: https://rajbasu.itch.io/midtermproj
+
 # MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
 - individually, make a short small AUTOBIOGRAPHICAL game inspired by some memory / moment of your life
 - character-based game (move a character around in a world) with 1 core mechanic (you decide)
