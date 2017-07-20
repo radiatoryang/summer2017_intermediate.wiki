@@ -41,9 +41,10 @@ https://github.com/chortletortle/belly-rubbing
 Jeremy: https://je1067.itch.io/summer2017-midterm-demo
 https://github.com/je1067/MidtermDemo
 
+Liam: https://spltsecnd.itch.io/midterm-project-dodge-the-fangirls 
+https://github.com/liamjkelly/Midterm-Project
 
 
-         
 
 # MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
 - individually, make a short small AUTOBIOGRAPHICAL game inspired by some memory / moment of your life
