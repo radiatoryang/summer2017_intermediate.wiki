@@ -16,11 +16,13 @@ Controls are the full qwerty keyboard to position where on her belly you are tou
 The core interaction is where and how you have to rub your partner, maybe it's back and forth between two areas or maybe its a general area. Different parts of the belly will light up and you will have to move your hands on the keyboard accordingly.
 
 Asset list:
+
 MODELS
 - hand, rubbing hand, flipping off hand
 - your girlfriend (belly, chest, head, maybe legs?)
 - window
 - haters
+
 SOUNDS
 - moans
 - rubbing noise?
