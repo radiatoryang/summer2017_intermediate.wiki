@@ -49,3 +49,13 @@ Akash: My game concept is a recreation of an event that took place while I lived
 
 Jeremy:I am making a short game about driving up north through the mountains with my dad. You will be sitting in the car while he drives, taking pictures of things before you fall asleep. It is in first person perspective and you are holding a camera, which you press SPACE to enable, and then you are looking through the camera in a zoomed in first person. Your mouse looks around and clicking the mouse takes a picture .Your eyes will slowly be closing over the whole game, so you are slowly getting tired. You will be looking around and you will take pictures of different things which will then give you a corresponding point value. Your goal is to take as many high value pictures, and thus gain the most points, before you fall asleep.
 Asset List: Camera, Trees, Mountains, Inside of Car (Dashboard, Steering Wheel), Dad? Driving Sounds, Soft Music, Camera Click
+
+Liam: My game is about dodging screaming fangirls. You have to make it to the stage without touching any of the fangirls, and then you have to stage dive off to win. The controls are the general WASD controls, and the camera perspective is third person, with a view from behind the player. This is so you can see all of the fangirls and how they move so you can plan out your route to the stage. The core interaction is jumping, so you can jump on the stage and win. 
+
+Asset list: fangirls/player (toy prototype used capsules, final version will have them modeled in Maya)
+stage/band (modeled in Maya)
+background music (some sort of rock/poppunk song)
+concert venue (walls, lighting)
+instruments-drums, guitar, bass, microphone (modeled in Maya)
+
+Todo: created basic gamebox (room with stage), place player and fangirls, program character movement, program jump command, program enemy oscillating movement
