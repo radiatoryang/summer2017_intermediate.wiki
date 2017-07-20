@@ -36,7 +36,8 @@ TODO LIST:
 - make lighting so parts of belly turn pink where you need to rub it (OR just make cubes spots where you need to rub?)
 - make an orgasm meter that depletes when hater shows up?
 
-
+***
+***
        
 Detmarson: My game concept is smashing bugs. Smash bad bugs for positive points and good bugs for negative points.
 The controls are the basic directional controls since the camera perspective will just be top-down.
