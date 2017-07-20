@@ -67,3 +67,15 @@ Sarah: My game is about the difficulty of navigating conversations as a person o
 Asset list: Person you are having a conversation with, basic environment (simple, probably a classroom or something of the sort), item to fidget with. A sort of Charlie Brown-esque "wah-wah" sound for the conversation.
 
 To do: create models (room, other person, fidget item), get dialogue and response lerps working, write dialogue trees for conversation, find sound, fine-tune code and balance gameplay.
+
+Raj: The player has lost sight of their younger sister. You must find her before the sun goes down. The controls are standard WASD to move, mouse to look around, and E to interact. The core interaction is between you and the people around, they will give you hints towards finding your sister. Asset list includes:
+
+Models
+- People
+- Houses
+- Environment (trees, fences, etc.)
+
+
+Todo:
+- Script dialogue for the NPCs
+- Code the controllers for the player, npc, and sister objects.
