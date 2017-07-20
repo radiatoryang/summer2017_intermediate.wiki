@@ -59,3 +59,11 @@ concert venue (walls, lighting)
 instruments-drums, guitar, bass, microphone (modeled in Maya)
 
 Todo: created basic gamebox (room with stage), place player and fangirls, program character movement, program jump command, program enemy oscillating movement
+
+***
+***
+Sarah: My game is about the difficulty of navigating conversations as a person on the Autism Spectrum. You have to maintain an appropriate level of eye contact, keep your stress down by fidgeting (but you can't fidget too much, as it's socially inappropriate), pay attention to subtitled dialogue and respond correctly, make sure you aren't dominating too much of the conversation, make sure you are talking about the right things, etc. 
+
+Asset list: Person you are having a conversation with, basic environment (simple, probably a classroom or something of the sort), item to fidget with. A sort of Charlie Brown-esque "wah-wah" sound for the conversation.
+
+To do: create models (room, other person, fidget item), get dialogue and response lerps working, write dialogue trees for conversation, find sound, fine-tune code and balance gameplay.
