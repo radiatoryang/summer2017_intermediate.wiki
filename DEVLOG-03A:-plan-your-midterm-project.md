@@ -30,11 +30,11 @@ SOUNDS
 - noise for when hater leaves
 
 TODO LIST:
-create hand using primitives
-create belly using primitives
-make script to handle input + convert it to usable gestures OR detect specific keys
-make lighting so parts of belly turn pink where you need to rub it (OR just make cubes spots where you need to rub?)
-make an orgasm meter that depletes when hater shows up?
+- create hand using primitives
+- create belly using primitives
+- make script to handle input + convert it to usable gestures OR detect specific keys
+- make lighting so parts of belly turn pink where you need to rub it (OR just make cubes spots where you need to rub?)
+- make an orgasm meter that depletes when hater shows up?
 
 
        
