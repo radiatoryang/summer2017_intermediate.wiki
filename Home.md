@@ -35,7 +35,8 @@ add links to your early WebGL prototype + your github repo
 Detmarson: https://detmarsontsao.itch.io/midterm-prototype?secret=Su4Q2992dRVMcyEMIxzkgtjmug
 https://github.com/Reapeth/InterGameDev-Midterm-Prototype
 
-Audie: going here
+Audie: https://chortletortle.itch.io/belly-rubbing-prototype
+https://github.com/chortletortle/belly-rubbing
 
 
 
