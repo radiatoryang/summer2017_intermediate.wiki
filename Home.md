@@ -44,6 +44,7 @@ https://github.com/je1067/MidtermDemo
 Liam: https://spltsecnd.itch.io/midterm-project-dodge-the-fangirls 
 https://github.com/liamjkelly/Midterm-Project
 
+Sarah: https://tromlui.itch.io/conversations-on-the-spectrum?secret=8QUmZviNzR5PZfkAgJyTCRvXQQ0 x https://github.com/tromlui/NYUMidterm
 
 
 # MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
