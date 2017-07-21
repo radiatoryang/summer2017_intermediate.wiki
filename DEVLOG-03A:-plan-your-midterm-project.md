@@ -89,3 +89,19 @@ For assets, I will need to create the different types of cheeses as well as mode
 
 To-do list create a basic shop for simple version try to adjust first person controls we did in class. Write code to allow the player to pick up and put down objects. Create a sample store to test out controls 
 Controls for game move with WASD move camera with mouse pick up with E toss item with right click drop with left click.
+
+***
+
+**Beckett:** My game is about going on an awkward hike with my dad, where he talks pretty much the entire time. The controls are simple: move around the woods and follow the trail with WASD and the mouse (to look around in first-person), and press the mouse buttons to choose dialog options at certain points in the "conversation". This dialog (faux-)choices make up the core interaction.
+
+Asset List:
+- Player
+- Dad
+- Basic terrain (made in Maya)
+- A few tree variations
+- A few rock variations
+- Forest sounds (birds, streams, wind, etc.)
+
+TODO List:
+- Create basic movement
+- Get test dialog system set up
