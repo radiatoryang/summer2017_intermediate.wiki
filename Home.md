@@ -68,6 +68,9 @@ https://github.com/ak4794/Midterm-WIP
 
 Raj: https://rajbasu.itch.io/midtermproj
 
+Beckett: https://beckett-m.itch.io/midterm-prototype / https://github.com/beckettm/midterm-project
+
+
 # MIDTERM PROJECT, DUE JULY 25 (TUESDAY)
 - individually, make a short small AUTOBIOGRAPHICAL game inspired by some memory / moment of your life
 - character-based game (move a character around in a world) with 1 core mechanic (you decide)
