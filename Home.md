@@ -11,6 +11,21 @@
 ***
 HOMEWORK GOES BELOW HERE
 ***
+   
+# WEEK 4A HOMEWORK, due JULY 27
+
+### devlog 04A: https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-04A:-polycount-report
+
+### lab 04A: maze generator tech demo https://github.com/radiatoryang/summer2017_intermediate/wiki/LAB-04A:-proc-gen,-vlambeer-style
+
+***
+add links to itch.io players and github repos below
+***
+     
+
+
+
+
 
 # WEEK 3B HOMEWORK, due July 25
 
