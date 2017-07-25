@@ -145,6 +145,8 @@ https://github.com/ak4794/rube-goddberg-hw
 
 Raj: https://rajbasu.itch.io/rubegoldberg
 
+Jack: https://lankleg.itch.io/rubegoldbergmachine
+
           
 
             
@@ -203,6 +205,8 @@ David: https://rat-haus.itch.io/homework2?secret=Th8jjewX9AFEeZ5O422WjPJt5U
 Beckett: https://beckett-m.itch.io/birthday-surprise | https://github.com/beckettm/birthday-surprise
 
 https://ak6894.itch.io/hide-and-seek-treasure-hw?secret=5PVf2jppRl3ov8sz1VF7oOUtk
+
+Jack: https://lankleg.itch.io/treasure
 
 
 ***
