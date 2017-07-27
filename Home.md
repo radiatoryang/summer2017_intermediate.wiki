@@ -55,7 +55,8 @@ https://github.com/je1067/ProceduralGen_test
 Omar https://omardir.itch.io/simply-cool-dungeon-generator?secret=VbrHEqQc6Ct2fJbvNHbQ2ZCUk
 https://github.com/Tonic720/Level_Generator
 
-Anthony: https://ak6894.itch.io/generator-hw-incomplete?secret=Bsffk8CsfqHPvgOo9KlNKrkZ0gw/ https://github.com/ak4794/generator-hw
+Anthony: https://ak6894.itch.io/generator-hw-incomplete 
+ https://github.com/ak4794/generator-hw
 
 # WEEK 3B HOMEWORK, due July 25
 
