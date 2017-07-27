@@ -18,7 +18,8 @@ HOMEWORK GOES BELOW HERE
 
 ### we started final projects! complete your assigned task(s) by Tuesday
 - on Tuesday, we will talk about branching / merging your work
-- until then, don't commit and push your work yet
+- until then, don't push your work to GitHub yet
+- IMPORTANT: WORK IN SEPARATE SCENES!!! (e.g. "MainScene_Robert" or "ControlsTest_Omar" etc)
 - have progress ready to show to your group on Tuesday
 
 ***
