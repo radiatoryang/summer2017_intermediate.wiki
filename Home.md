@@ -37,6 +37,8 @@ https://github.com/chortletortle/robert-yang-made-me-do-this-generator
 Jeremy:https://itch.io/game/edit/162132#published
 https://github.com/je1067/ProceduralGen_test
 
+**Beckett:** https://beckett-m.itch.io/island-generator / https://github.com/beckettm/island-generator
+
 # WEEK 3B HOMEWORK, due July 25
 
 ## TURN IN YOUR MIDTERM PROJECT
