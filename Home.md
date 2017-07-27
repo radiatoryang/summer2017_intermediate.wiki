@@ -11,6 +11,18 @@
 ***
 HOMEWORK GOES BELOW HERE
 ***
+
+# WEEK 4B HOMEWORK, due AUG 1
+
+### devlog 04B: read "What Do Prototypes Prototype"
+
+### we started final projects! complete your assigned task(s) by Tuesday
+- on Tuesday, we will talk about branching / merging your work
+- until then, don't commit and push your work yet
+- have progress ready to show to your group on Tuesday
+
+***
+***
    
 # WEEK 4A HOMEWORK, due JULY 27
 
