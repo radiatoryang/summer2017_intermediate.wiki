@@ -34,6 +34,9 @@ https://github.com/Reapeth/HW4
 Audie: https://chortletortle.itch.io/robert-yang-made-me-generate-this x 
 https://github.com/chortletortle/robert-yang-made-me-do-this-generator
 
+Jeremy:https://itch.io/game/edit/162132#published
+https://github.com/je1067/ProceduralGen_test
+
 # WEEK 3B HOMEWORK, due July 25
 
 ## TURN IN YOUR MIDTERM PROJECT
