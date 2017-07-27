@@ -14,7 +14,7 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 4B HOMEWORK, due AUG 1
 
-### devlog 04B: read "What Do Prototypes Prototype"
+### devlog 04B: read "What Do Prototypes Prototype" https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-04B:-what-do-prototypes-prototype%3F
 
 ### we started final projects! complete your assigned task(s) by Tuesday
 - on Tuesday, we will talk about branching / merging your work
