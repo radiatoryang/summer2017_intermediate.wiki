@@ -28,7 +28,8 @@ Liam: https://spltsecnd.itch.io/generatormeister / https://github.com/liamjkelly
 Akash: https://ar3451.itch.io/procedural-level-generation
 https://github.com/ar3451/Procedural-generation
 
-
+Detmarson: https://detmarsontsao.itch.io/hw4?secret=Y4mY4AC0IHEADD7MFBU0QK0gPrA
+https://github.com/Reapeth/HW4
 
 
 # WEEK 3B HOMEWORK, due July 25
