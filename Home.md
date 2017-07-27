@@ -31,6 +31,8 @@ https://github.com/ar3451/Procedural-generation
 Detmarson: https://detmarsontsao.itch.io/hw4?secret=Y4mY4AC0IHEADD7MFBU0QK0gPrA
 https://github.com/Reapeth/HW4
 
+Audie: https://chortletortle.itch.io/robert-yang-made-me-generate-this x 
+
 
 # WEEK 3B HOMEWORK, due July 25
 
