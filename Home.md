@@ -32,7 +32,7 @@ Detmarson: https://detmarsontsao.itch.io/hw4?secret=Y4mY4AC0IHEADD7MFBU0QK0gPrA
 https://github.com/Reapeth/HW4
 
 Audie: https://chortletortle.itch.io/robert-yang-made-me-generate-this x 
-
+https://github.com/chortletortle/robert-yang-made-me-do-this-generator
 
 # WEEK 3B HOMEWORK, due July 25
 
