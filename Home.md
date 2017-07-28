@@ -58,6 +58,8 @@ https://github.com/Tonic720/Level_Generator
 Anthony: https://ak6894.itch.io/generator-hw-incomplete 
  https://github.com/ak4794/generator-hw
 
+Jack: https://lankleg.itch.io/procgen
+
 # WEEK 3B HOMEWORK, due July 25
 
 ## TURN IN YOUR MIDTERM PROJECT
