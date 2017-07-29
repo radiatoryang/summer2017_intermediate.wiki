@@ -59,6 +59,7 @@ Anthony: https://ak6894.itch.io/generator-hw-incomplete
  https://github.com/ak4794/generator-hw
 
 Jack: https://lankleg.itch.io/procgen
+https://github.com/jackwax/Week05Pathmaker
 
 # WEEK 3B HOMEWORK, due July 25
 
@@ -179,6 +180,7 @@ https://github.com/ak4794/rube-goddberg-hw
 Raj: https://rajbasu.itch.io/rubegoldberg
 
 Jack: https://lankleg.itch.io/rubegoldbergmachine
+https://github.com/jackwax/homeworkweek3rubegoldbergmachine
 
           
 
@@ -240,7 +242,7 @@ Beckett: https://beckett-m.itch.io/birthday-surprise | https://github.com/becket
 https://ak6894.itch.io/hide-and-seek-treasure-hw?secret=5PVf2jppRl3ov8sz1VF7oOUtk
 
 Jack: https://lankleg.itch.io/treasure
-
+https://github.com/jackwax/homeworkweek2treasuregame
 
 ***
 
