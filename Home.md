@@ -25,6 +25,15 @@ how to share and sync your files across your group
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 5A HOMEWORK, due AUG 3
+
+### prepare for in-class playtest on Thursday
+- integrate your systems to make a rough (but functioning!) prototype! all your core systems should be present and functional somehow! it's OK if there are bugs, it's OK if it's gray boxes and no full level... but the core game should be prototyped!!
+- we will playtest in-class on Thursday
+
+***
+***
+
 # WEEK 4B HOMEWORK, due AUG 1
 
 ### devlog 04B: read "What Do Prototypes Prototype" https://github.com/radiatoryang/summer2017_intermediate/wiki/DEVLOG-04B:-what-do-prototypes-prototype%3F
