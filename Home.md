@@ -3,7 +3,7 @@
 ### GIT COLLABORATION PROCESS
 how to share and sync your files across your group
 
-1. Commit and push your work on [your branch]
+1. Commit and push your current work on [your branch] (or, GitKraken will auto-stash it for you, just pop it later)
 2. Right-click on your remote in the left sidebar, select `"Fetch"`
 3. Right-click on `[REMOTE]/master`, select `"Merge [REMOTE]/master into [your branch]"` -- **BE CAREFUL, DO NOT SELECT "Merge [your branch] into master", THAT'S THE WRONG WAY AROUND**
 4. Merge Conflicts may appear! Click on the merge conflicts and resolve them... you usually need to pick between the version in [your branch] or the version on [remote/master].
@@ -24,6 +24,12 @@ how to share and sync your files across your group
 ***
 HOMEWORK GOES BELOW HERE
 ***
+
+# WEEK 5B HOMEWORK, due AUG 8
+
+### prepare for another in-class playtest on Tuesday
+- integrate your systems to make a rough (but functioning!) prototype! all your core systems should be present and functional somehow! it's OK if there are bugs, it's OK if it's gray boxes and no full level... but the core game should be prototyped!!
+- we will playtest in-class on Tuesday
 
 # WEEK 5A HOMEWORK, due AUG 3
 
