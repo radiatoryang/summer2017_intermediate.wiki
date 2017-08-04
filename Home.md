@@ -3,14 +3,15 @@
 ### GIT COLLABORATION PROCESS
 how to share and sync your files across your group
 
-1. Commit and push your current work on [your branch] (or, GitKraken will auto-stash it for you, just pop it later)
+1. Commit your current work on [your local branch] (or, GitKraken will auto-stash it for you, you can always grab your files later)
 2. Right-click on your remote ("origin" or "github") in the left sidebar, select `"Fetch"`... this will update your main view so you can see if there's recent updates
 3. Right-click on `[REMOTE]/master`, select `"Merge [REMOTE]/master into [your local branch]"` -- **BE CAREFUL, DO NOT SELECT "Merge [your branch] into master", THAT'S THE WRONG WAY AROUND**
-4. Merge Conflicts may appear! Click on the merge conflicts and resolve them... you usually need to pick between the version in [your branch] or the version on [remote/master].
+4. Merge Conflicts may appear! Click on the merge conflicts and resolve them... you usually need to pick between the version in [your branch] or the version on [remote/master]. ** DO NOT CLICK "RESOLVE CONFLICTS" UNLESS YOU'RE GETTING GITKRAKEN ERROR MESSAGES FOR A SPECIFIC FILE **
 5. Make sure the merge-commit is finished (click `Commit and Merge` at the bottom when you're done)
-6. Push [your branch]
-7. Create a new Pull Request on GitHub.com, it should have a green checkmark that says "OK to merge automatically"
-8. Ask a group member to review your PR. NEVER APPROVE YOUR OWN PR!!!
+6. Now, if GitKraken made an auto-stash, you can right-click on the stash and select `Pop Stash` to retrieve your files from before, and merge them back into your branch... there may be new merge conflicts here too, so resolve them like in steps 4+5... after you resolve them, commit your files
+7. Push [your branch]
+8. Create a new Pull Request on GitHub.com, it should have a green checkmark that says "OK to merge automatically"
+9. Ask a group member to review your PR. NEVER APPROVE YOUR OWN PR!!!
 
 <!-- (commented out for second half of semester)
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
