@@ -4,12 +4,13 @@
 how to share and sync your files across your group
 
 1. Commit and push your current work on [your branch] (or, GitKraken will auto-stash it for you, just pop it later)
-2. Right-click on your remote in the left sidebar, select `"Fetch"`
-3. Right-click on `[REMOTE]/master`, select `"Merge [REMOTE]/master into [your branch]"` -- **BE CAREFUL, DO NOT SELECT "Merge [your branch] into master", THAT'S THE WRONG WAY AROUND**
+2. Right-click on your remote ("origin" or "github") in the left sidebar, select `"Fetch"`... this will update your main view so you can see if there's recent updates
+3. Right-click on `[REMOTE]/master`, select `"Merge [REMOTE]/master into [your local branch]"` -- **BE CAREFUL, DO NOT SELECT "Merge [your branch] into master", THAT'S THE WRONG WAY AROUND**
 4. Merge Conflicts may appear! Click on the merge conflicts and resolve them... you usually need to pick between the version in [your branch] or the version on [remote/master].
-5. Make sure the merge-commit is finished, and then push [your branch]
-6. Create a new Pull Request on GitHub.com
-7. Ask a group member to review your PR. NEVER APPROVE YOUR OWN PR!!!
+5. Make sure the merge-commit is finished (click `Commit and Merge` at the bottom when you're done)
+6. Push [your branch]
+7. Create a new Pull Request on GitHub.com, it should have a green checkmark that says "OK to merge automatically"
+8. Ask a group member to review your PR. NEVER APPROVE YOUR OWN PR!!!
 
 <!-- (commented out for second half of semester)
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
