@@ -28,11 +28,11 @@ HOMEWORK GOES BELOW HERE
 ***
 
 ## FINAL PROJECT DELIVERABLE due August 14 (Monday) at 11:59 PM EST
-- this is a "STUDY"!... it's OK if it's incomplete, it's OK if you didn't fully finish, it's OK if it has bugs or if the game breaks
-- try to have a functional "core" working
+- this is a "STUDY"!... it's OK if it's incomplete, it's OK if you didn't fully finish, it's OK if it has bugs or if the game breaks!! you hopefully learned a lot from it
+- try to have a functional "core" working, at least! you don't need fancy menus or end screens
 ### ONE PER GROUP: an itch.io page
 - 3 screenshots
-- 1 paragraph description
+- 1 paragraph description about what this project was / what you all generally learned from it
 - Windows and OSX builds
 ### EACH STUDENT: DM me a post-mortem over Slack...
 - Paragraph 0: give an example of a C# code task, a 3D asset task, and a Unity tuning task that you did
