@@ -27,6 +27,21 @@ how to share and sync your files across your group
 HOMEWORK GOES BELOW HERE
 ***
 
+## FINAL PROJECT DELIVERABLE due August 14 (Monday) at 11:59 PM EST
+- this is a "STUDY"!... it's OK if it's incomplete, it's OK if you didn't fully finish, it's OK if it has bugs or if the game breaks
+- try to have a functional "core" working
+### ONE PER GROUP: an itch.io page
+- 3 screenshots
+- 1 paragraph description
+- Windows and OSX builds
+### EACH STUDENT: DM me a post-mortem over Slack...
+- Paragraph 0: give an example of a C# code task, a 3D asset task, and a Unity tuning task that you did
+- Paragraph 1: what went "right"?
+- Paragraph 2: what went "wrong"?
+- Paragraph 3: how does this affect your approach to game development?
+
+***
+
 # WEEK 5B HOMEWORK, due AUG 8
 
 ### prepare for another in-class playtest on Tuesday
