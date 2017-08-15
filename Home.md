@@ -41,6 +41,7 @@ HOMEWORK GOES BELOW HERE
 - Paragraph 3: how does this affect your approach to game development?
 
 ***
+**Doom 1:** https://spltsecnd.itch.io/robert-yangs-doom-1-simulator
 
 # WEEK 5B HOMEWORK, due AUG 8
 
