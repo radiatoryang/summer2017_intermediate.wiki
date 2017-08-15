@@ -43,6 +43,9 @@ HOMEWORK GOES BELOW HERE
 ***
 **Doom 1:** https://spltsecnd.itch.io/robert-yangs-doom-1-simulator / https://github.com/tromlui/LesbianDoom
 
+**SORTAHOT:** https://beckett-m.itch.io/sortahot / https://github.com/beckettm/superhot-clone
+
+
 # WEEK 5B HOMEWORK, due AUG 8
 
 ### prepare for another in-class playtest on Tuesday
