@@ -25,7 +25,7 @@ _first, we must tell git to turn your project folder into a repository_
 ## PART 3: MAKE A COMMIT ("commit" = a backup / snapshot of your project files)
 _to backup your files, you must "stage" the file to get it ready, then "commit" it_
 
-1. you should see 3 boxes: "Unstaged Files", "Staged Files", and "Commit Message"
+1. you should see 3 panes: "Unstaged Files", "Staged Files", and "Commit Message"
 2. type in a descriptive Commit Message that explains what you did... good examples: "added level 3, removed grandma boss"... bad examples: "blah blah, poop, I hate github"
 3. in Unstaged Files, hover over a file and click "Stage File" to stage it. Wait a little while for it to appear in the Staged Files section.
 4. keep doing this for all your files, or click "Stage all changes"
